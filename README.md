@@ -16,4 +16,5 @@ Si j'avais eu plus de temps, j'aurais travaillé sur :
 - la gestion des dtypes (notamment les dates) dans les df
 - la création d'une bdd plus robuste avec des dtype spécifiques pour chaque colonne
 - la gestion des erreurs, si il y a la moindre erreur, le script plante.
+- la gestion des chemins de fichiers avec pathlib
 
